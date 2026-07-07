@@ -1,0 +1,2 @@
+# Ibrohimxon-omborxonasi
+bismillah
